@@ -1,0 +1,8 @@
+{
+  "manifest_version": 3,
+  "name": "Широкие лайки для SoundCloud",
+  "version": "1.3",
+  "description": "Растягивает сетку лайков на всю ширину окна",
+  "icons": { "128": "icon128.png" },
+  "content_scripts": [{ "matches": ["https://soundcloud.com/*"], "js": ["content.js"], "css": ["wide.css"] }]
+}
