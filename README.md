@@ -3,4 +3,14 @@
 
 выстраивает больше треков в одну линию в избранном 
 
+Установка/Install
+ру:
 
+Code → Download ZIP, распакуйте архив.
+Откройте chrome://extensions и включите «Режим разработчика».
+«Загрузить распакованное расширение» → выберите распакованную папку.
+en:
+
+Code → Download ZIP, unpack the archive.
+Open chrome://extensions and enable “Developer Mode”.
+“Load unpacked extension” → select the unpacked folder.
