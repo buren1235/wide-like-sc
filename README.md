@@ -1,9 +1,9 @@
 <img width="1889" height="853" alt="chrome_ZEjglZIqch" src="https://github.com/user-attachments/assets/9cfc2d92-cdf4-42a2-9847-7c2e59df44d1" />
 
 
-ру:выстраивает больше треков в одну линию в избранном 
+ру:выстраивает больше треков в одну линию в избранном.Неофициальное расширение. 
 
-en:arranges more tracks in one line in favorites
+en:arranges more tracks in one line in favorites.Unnoficial extencion.
 
 
 
