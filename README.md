@@ -7,12 +7,12 @@
 
 ру:
 
-Code → Download ZIP, распакуйте архив.
-Откройте chrome://extensions и включите «Режим разработчика».
-«Загрузить распакованное расширение» → выберите распакованную папку.
+1.Code → Download ZIP, распакуйте архив.
+2.Откройте chrome://extensions и включите «Режим разработчика».
+3.«Загрузить распакованное расширение» → выберите распакованную папку.
 
 en:
 
-Code → Download ZIP, unpack the archive.
-Open chrome://extensions and enable “Developer Mode”.
-“Load unpacked extension” → select the unpacked folder.
+1.Code → Download ZIP, unpack the archive.
+2.Open chrome://extensions and enable “Developer Mode”.
+3.“Load unpacked extension” → select the unpacked folder.
