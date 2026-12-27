@@ -1,2 +1,6 @@
-# -
+<img width="1889" height="853" alt="chrome_ZEjglZIqch" src="https://github.com/user-attachments/assets/9cfc2d92-cdf4-42a2-9847-7c2e59df44d1" />
+
+
 выстраивает больше треков в одну линию в избранном 
+
+
