@@ -12,11 +12,15 @@ en:arranges more tracks in one line in favorites
 ру:
 
 1.Code → Download ZIP, распакуйте архив.
+
 2.Откройте chrome://extensions и включите «Режим разработчика».
+
 3.«Загрузить распакованное расширение» → выберите распакованную папку.
 
 en:
 
 1.Code → Download ZIP, unpack the archive.
+
 2.Open chrome://extensions and enable “Developer Mode”.
+
 3.“Load unpacked extension” → select the unpacked folder.
